@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Media - My Mini-Site</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="activities.html">Activities</a>
+      <a href="media.html" class="active">Media</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Club Media</h1>
+    <p>Explore our sample video clip, audio recording, and behind-the-scenes setup.</p>
+
+    <section class="media-section">
+      <h2>Featured Video</h2>
+      <p>This short sample video demonstrates embedding HTML5 video playback with custom controls, a poster thumbnail, and fallback content.</p>
+
+      <video width="560" height="315" controls poster="images/video-thumbnail.jpg">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Your browser does not support the video element.
+        <a href="https://www.w3schools.com/html/mov_bbb.mp4">Download the video here</a>.
+      </video>
+    </section>
+
+    <section class="media-section">
+      <h2>Featured Audio</h2>
+      <p>This audio clip shows how to embed sound directly in a webpage using native browser controls without any external plugins.</p>
+
+      <div class="audio-box">
+        <audio controls>
+          <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+          <a href="https://www.w3schools.com/html/horse.mp3">Download the audio here</a>.
+        </audio>
+      </div>
+    </section>
+
+    <section class="media-section">
+      <h2>Media Production</h2>
+      <p>Our club members prepare scripts, record short walkthroughs, and check sound quality before publishing content.</p>
+      <img class="media-image" src="images/media-setup.jpg" alt="Camera and microphone setup for club media production">
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 My Mini-Site</p>
+  </footer>
+</body>
+</html>

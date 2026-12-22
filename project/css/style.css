@@ -113,3 +113,49 @@ tbody tr:nth-child(even) {
 tbody tr:hover {
   background-color: #e0e7ff;
 }
+/* === Session 10: Media Page Styling === */
+.media-section {
+  margin-top: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.media-section:last-of-type {
+  border-bottom: none;
+}
+
+.media-section h2 {
+  color: #1e3a8a;
+  margin-top: 0;
+}
+
+video {
+  display: block;
+  margin: 16px auto;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.audio-box {
+  margin: 16px 0;
+  padding: 12px;
+  background-color: #f3f4f6;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  max-width: 560px;
+}
+
+audio {
+  display: block;
+  width: 100%;
+}
+
+.media-image {
+  display: block;
+  max-width: 100%;
+  width: 560px;
+  height: auto;
+  margin: 16px auto;
+  border-radius: 6px;
+}
